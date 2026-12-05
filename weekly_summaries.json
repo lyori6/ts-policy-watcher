@@ -9076,5 +9076,30 @@
         "commit_hash": "21804f1e47c1170dfb91833173e38f28a765b4cf"
       }
     ]
+  },
+  "2026-11-29_to_2026-12-05": {
+    "run_metadata": {
+      "run_date": "2026-12-05T01:35:12.833610+00:00",
+      "run_type": "scheduled",
+      "week_start": "2026-11-29",
+      "week_end": "2026-12-05",
+      "generated_by": "friday_automation"
+    },
+    "summary": "## Executive Summary\n- **Policy Clarification**: Significant updates were made to clarify eligibility for appeals and blocking processes on Meta platforms, enhancing user understanding and reducing confusion.\n- **Branding and Language Expansion**: Meta continued to strengthen its branding across platforms and expanded language options to improve accessibility.\n- **Help Center Overhaul**: The Help Center underwent substantial restructuring, adding new sections and articles to better support users, particularly in regional safety and impersonation issues.\n\n## Platform Highlights\n### Meta\n- **Appeal Process**:\n  - Removed redundant text and clarified eligibility for appeals.\n  - Updated related articles and footer links for better navigation.\n  - Added more language options and improved formatting.\n- **Blocking People**:\n  - Updated branding to include \"Login \u2022 Instagram\" and \"from Meta.\"\n  - Expanded language options and updated the copyright year.\n  - Restructured the Help Center with new sections and articles.\n  - Simplified the \"Blocking People\" help article and added a feedback section.\n\n## Risk Assessment\n- **Immediate Attention Required**:\n  - **Help Center Restructuring**: Ensure that the new Help Center structure is thoroughly tested to avoid user confusion and ensure all necessary information is easily accessible.\n  - **Feedback Section**: Monitor the effectiveness of the new \"Was this helpful?\" section to gather user feedback and make necessary adjustments.\n\n## Trends Analysis\n- **Consistent Branding**: Meta is increasingly integrating its branding across all platforms, which may help in creating a unified user experience.\n- **Expanded Language Support**: There is a clear trend towards making platforms more accessible by adding more language options.\n- **Regional Safety Focus**: The addition of articles related to regional safety acts indicates a growing emphasis on compliance with local regulations and user protection.\n- **User Feedback Mechanisms**: The introduction of feedback sections in help articles suggests a shift towards more user-centric support, aiming to improve user satisfaction and engagement.",
+    "changes_count": 1,
+    "changed_policies": [
+      {
+        "policy_key": "meta-appeal-process",
+        "file_path": "snapshots/production/meta-appeal-process/snapshot.html",
+        "commit_date": "2026-12-04 22:22:07 +0000",
+        "commit_hash": "3ddd5fbb5c6d3f89275fa5a7760f47a5fd7db575"
+      },
+      {
+        "policy_key": "meta-blocking-people",
+        "file_path": "snapshots/production/meta-blocking-people/snapshot.html",
+        "commit_date": "2026-12-04 22:22:07 +0000",
+        "commit_hash": "3ddd5fbb5c6d3f89275fa5a7760f47a5fd7db575"
+      }
+    ]
   }
 }
