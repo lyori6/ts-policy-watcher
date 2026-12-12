@@ -9101,5 +9101,30 @@
         "commit_hash": "3ddd5fbb5c6d3f89275fa5a7760f47a5fd7db575"
       }
     ]
+  },
+  "2026-12-06_to_2026-12-12": {
+    "run_metadata": {
+      "run_date": "2026-12-12T10:00:42.101183+00:00",
+      "run_type": "scheduled",
+      "week_start": "2026-12-06",
+      "week_end": "2026-12-12",
+      "generated_by": "friday_automation"
+    },
+    "summary": "## Executive Summary\n\n- **Streamlined Appeal Processes**: Meta significantly simplified the appeal process for Instagram content decisions, focusing on direct links and clearer instructions.\n- **Enhanced User Navigation**: Both Meta and Instagram improved navigation structures, making it easier for users to find relevant information and support.\n- **Reduced Redundancy**: Outdated and redundant content was removed across multiple platforms, leading to more concise and user-friendly documentation.\n\n## Platform Highlights\n\n### Meta\n\n- **Appeal Process**:\n  - Removed initial login and navigation sections.\n  - Added direct link to the appeal process for Instagram\u2019s content decision to the Oversight Board.\n  - Simplified structure to focus solely on the appeal process.\n  - Removed redundant and outdated sections.\n  - Added clearer instructions on the appeal process, including the necessity to first request a review.\n  - Emphasized the 15-day window for appeals.\n  - Removed footer content and unnecessary icons.\n  - Added direct links to specific appeal processes for trademark and copyright reasons, and for disabled accounts in Colombia.\n  - Simplified language to make the appeal process more accessible.\n\n- **Blocking People**:\n  - Removed redundant login and navigation links.\n  - Added clearer navigation structure with distinct sections.\n  - Added specific links to detailed help articles on blocking, unblocking, and related privacy settings.\n  - Added information on how to block or unblock someone, including the impact on comments, likes, and mentions.\n  - Added links to Meta AI support and personalized support options.\n  - Removed outdated copyright year and replaced with the current year.\n  - Removed redundant and outdated links to less relevant services.\n  - Added clearer and more concise language throughout the document.\n  - Removed unnecessary repetition of the word \"Instagram\" in section headings.\n  - Added consistent use of bullet points and icons for better visual organization.\n  - Removed redundant and outdated information on various online safety acts.\n  - Added clearer instructions on how to report content and manage privacy settings.\n  - Removed unnecessary and outdated information on third-party apps and Instagram on the web.\n\n## Risk Assessment\n\n- **Immediate Attention Required**:\n  - Ensure that the new appeal process for Instagram content decisions is thoroughly tested to avoid any user confusion or delays in the appeal process.\n  - Verify that all outdated links and information have been properly removed to prevent users from accessing incorrect or misleading content.\n  - Confirm that the new navigation structures are intuitive and that users can easily find the information they need.\n\n## Trends Analysis\n\n- **Pattern of Simplification**: Across both Meta and Instagram, there is a clear trend towards simplifying user interfaces and documentation. This includes removing redundant content, adding clearer instructions, and improving navigation structures.\n- **Focus on User Support**: There is an increased emphasis on providing direct links to support articles and personalized support options, indicating a shift towards more user-centric design.\n- **Consistency in Language**: Both platforms have moved towards more concise and straightforward language, making it easier for users to understand and follow instructions.",
+    "changes_count": 1,
+    "changed_policies": [
+      {
+        "policy_key": "meta-appeal-process",
+        "file_path": "snapshots/production/meta-appeal-process/snapshot.html",
+        "commit_date": "2026-12-12 07:30:38 +0000",
+        "commit_hash": "a759eae00320e55d1600d11a27be7ccebc620b07"
+      },
+      {
+        "policy_key": "meta-blocking-people",
+        "file_path": "snapshots/production/meta-blocking-people/snapshot.html",
+        "commit_date": "2026-12-12 07:30:38 +0000",
+        "commit_hash": "a759eae00320e55d1600d11a27be7ccebc620b07"
+      }
+    ]
   }
 }
