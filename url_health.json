@@ -6,11 +6,19 @@
       "url": "https://help.whatnot.com/hc/en-us/articles/360061224972-Prohibited-or-Restricted-Items-on-Whatnot",
       "current_status": "failed",
       "last_success": "2026-11-27T23:10:48.566966Z",
-      "last_failure": "2026-12-12T07:22:07.875370Z",
-      "consecutive_failures": 2,
-      "total_checks": 854,
+      "last_failure": "2026-12-18T19:28:08.121610Z",
+      "consecutive_failures": 3,
+      "total_checks": 855,
       "success_count": 837,
       "health_history": [
+        {
+          "timestamp": "2026-12-18T19:28:08.121610Z",
+          "status": "failed",
+          "http_status": 403,
+          "response_time_ms": 1240,
+          "error_message": "HTTP 403",
+          "ssl_valid": null
+        },
         {
           "timestamp": "2026-12-12T07:22:07.875370Z",
           "status": "failed",
@@ -242,14 +250,6 @@
           "response_time_ms": 2554,
           "error_message": null,
           "ssl_valid": true
-        },
-        {
-          "timestamp": "2026-05-22T17:06:07.928635Z",
-          "status": "degraded",
-          "http_status": 200,
-          "response_time_ms": 3238,
-          "error_message": null,
-          "ssl_valid": true
         }
       ]
     },
@@ -259,11 +259,19 @@
       "url": "https://help.whatnot.com/hc/en-us/articles/29262074925069-Hate-and-Harassment-Policy",
       "current_status": "failed",
       "last_success": "2026-11-27T23:10:48.584730Z",
-      "last_failure": "2026-12-12T07:22:08.121826Z",
-      "consecutive_failures": 2,
-      "total_checks": 854,
+      "last_failure": "2026-12-18T19:28:08.265178Z",
+      "consecutive_failures": 3,
+      "total_checks": 855,
       "success_count": 833,
       "health_history": [
+        {
+          "timestamp": "2026-12-18T19:28:08.265178Z",
+          "status": "failed",
+          "http_status": 403,
+          "response_time_ms": 1379,
+          "error_message": "HTTP 403",
+          "ssl_valid": null
+        },
         {
           "timestamp": "2026-12-12T07:22:08.121826Z",
           "status": "failed",
@@ -495,14 +503,6 @@
           "response_time_ms": 2262,
           "error_message": null,
           "ssl_valid": true
-        },
-        {
-          "timestamp": "2026-05-22T17:06:08.160684Z",
-          "status": "degraded",
-          "http_status": 200,
-          "response_time_ms": 3470,
-          "error_message": null,
-          "ssl_valid": true
         }
       ]
     },
@@ -512,11 +512,19 @@
       "url": "https://help.whatnot.com/hc/en-us/articles/360061197472-Whatnot-Community-Guidelines",
       "current_status": "failed",
       "last_success": "2026-12-04T22:17:49.027612Z",
-      "last_failure": "2026-12-12T07:22:07.859453Z",
-      "consecutive_failures": 1,
-      "total_checks": 854,
+      "last_failure": "2026-12-18T19:28:08.081503Z",
+      "consecutive_failures": 2,
+      "total_checks": 855,
       "success_count": 835,
       "health_history": [
+        {
+          "timestamp": "2026-12-18T19:28:08.081503Z",
+          "status": "failed",
+          "http_status": 403,
+          "response_time_ms": 1173,
+          "error_message": "HTTP 403",
+          "ssl_valid": null
+        },
         {
           "timestamp": "2026-12-12T07:22:07.859453Z",
           "status": "failed",
@@ -746,14 +754,6 @@
           "status": "degraded",
           "http_status": 200,
           "response_time_ms": 2350,
-          "error_message": null,
-          "ssl_valid": true
-        },
-        {
-          "timestamp": "2026-05-22T17:06:07.711989Z",
-          "status": "degraded",
-          "http_status": 200,
-          "response_time_ms": 2939,
           "error_message": null,
           "ssl_valid": true
         }
@@ -1017,12 +1017,20 @@
       "platform": "TikTok",
       "url": "https://support.tiktok.com/en/live-gifts-wallet/tiktok-live/moderating-on-tiktok-live",
       "current_status": "degraded",
-      "last_success": "2026-12-12T07:22:08.837348Z",
+      "last_success": "2026-12-18T19:28:09.813591Z",
       "last_failure": "2026-01-26T02:27:13.196839Z",
       "consecutive_failures": 0,
-      "total_checks": 854,
-      "success_count": 850,
+      "total_checks": 855,
+      "success_count": 851,
       "health_history": [
+        {
+          "timestamp": "2026-12-18T19:28:09.813591Z",
+          "status": "degraded",
+          "http_status": 200,
+          "response_time_ms": 2837,
+          "error_message": null,
+          "ssl_valid": true
+        },
         {
           "timestamp": "2026-12-12T07:22:08.837348Z",
           "status": "degraded",
@@ -1254,14 +1262,6 @@
           "response_time_ms": 2302,
           "error_message": null,
           "ssl_valid": true
-        },
-        {
-          "timestamp": "2026-05-22T17:06:08.239219Z",
-          "status": "degraded",
-          "http_status": 200,
-          "response_time_ms": 3538,
-          "error_message": null,
-          "ssl_valid": true
         }
       ]
     },
@@ -1270,12 +1270,20 @@
       "platform": "TikTok",
       "url": "https://seller-us.tiktok.com/university/rule-detail/10003057?identity=1",
       "current_status": "healthy",
-      "last_success": "2026-12-12T07:22:09.959943Z",
+      "last_success": "2026-12-18T19:28:10.122548Z",
       "last_failure": null,
       "consecutive_failures": 0,
-      "total_checks": 854,
-      "success_count": 854,
+      "total_checks": 855,
+      "success_count": 855,
       "health_history": [
+        {
+          "timestamp": "2026-12-18T19:28:10.122548Z",
+          "status": "healthy",
+          "http_status": 200,
+          "response_time_ms": 1912,
+          "error_message": null,
+          "ssl_valid": true
+        },
         {
           "timestamp": "2026-12-12T07:22:09.959943Z",
           "status": "healthy",
@@ -1507,14 +1515,6 @@
           "response_time_ms": 2425,
           "error_message": null,
           "ssl_valid": true
-        },
-        {
-          "timestamp": "2026-05-22T17:06:10.418337Z",
-          "status": "degraded",
-          "http_status": 200,
-          "response_time_ms": 2447,
-          "error_message": null,
-          "ssl_valid": true
         }
       ]
     },
@@ -1523,12 +1523,20 @@
       "platform": "Meta",
       "url": "https://transparency.meta.com/policies/community-standards/",
       "current_status": "degraded",
-      "last_success": "2026-12-12T07:22:11.073885Z",
+      "last_success": "2026-12-18T19:28:11.656129Z",
       "last_failure": null,
       "consecutive_failures": 0,
-      "total_checks": 854,
-      "success_count": 854,
+      "total_checks": 855,
+      "success_count": 855,
       "health_history": [
+        {
+          "timestamp": "2026-12-18T19:28:11.656129Z",
+          "status": "degraded",
+          "http_status": 200,
+          "response_time_ms": 2826,
+          "error_message": null,
+          "ssl_valid": true
+        },
         {
           "timestamp": "2026-12-12T07:22:11.073885Z",
           "status": "degraded",
@@ -1760,14 +1768,6 @@
           "response_time_ms": 2746,
           "error_message": null,
           "ssl_valid": true
-        },
-        {
-          "timestamp": "2026-05-22T17:06:10.488162Z",
-          "status": "degraded",
-          "http_status": 200,
-          "response_time_ms": 2398,
-          "error_message": null,
-          "ssl_valid": true
         }
       ]
     },
@@ -1775,13 +1775,21 @@
       "slug": "meta-appeal-process",
       "platform": "Meta",
       "url": "https://help.instagram.com/675885993348720",
-      "current_status": "healthy",
-      "last_success": "2026-12-12T07:22:10.863959Z",
+      "current_status": "degraded",
+      "last_success": "2026-12-18T19:28:13.131819Z",
       "last_failure": "2026-02-01T06:59:08.280007Z",
       "consecutive_failures": 0,
-      "total_checks": 854,
-      "success_count": 839,
+      "total_checks": 855,
+      "success_count": 840,
       "health_history": [
+        {
+          "timestamp": "2026-12-18T19:28:13.131819Z",
+          "status": "degraded",
+          "http_status": 200,
+          "response_time_ms": 3611,
+          "error_message": null,
+          "ssl_valid": true
+        },
         {
           "timestamp": "2026-12-12T07:22:10.863959Z",
           "status": "healthy",
@@ -2013,14 +2021,6 @@
           "response_time_ms": 2264,
           "error_message": null,
           "ssl_valid": true
-        },
-        {
-          "timestamp": "2026-05-22T17:06:10.392387Z",
-          "status": "degraded",
-          "http_status": 200,
-          "response_time_ms": 2040,
-          "error_message": null,
-          "ssl_valid": true
         }
       ]
     },
@@ -2029,12 +2029,20 @@
       "platform": "TikTok",
       "url": "https://support.tiktok.com/en/using-tiktok/followers-and-following/blocking-the-users",
       "current_status": "degraded",
-      "last_success": "2026-12-12T07:22:10.309200Z",
+      "last_success": "2026-12-18T19:28:11.012505Z",
       "last_failure": "2026-03-04T13:11:04.113565Z",
       "consecutive_failures": 0,
-      "total_checks": 854,
-      "success_count": 849,
+      "total_checks": 855,
+      "success_count": 850,
       "health_history": [
+        {
+          "timestamp": "2026-12-18T19:28:11.012505Z",
+          "status": "degraded",
+          "http_status": 200,
+          "response_time_ms": 2414,
+          "error_message": null,
+          "ssl_valid": true
+        },
         {
           "timestamp": "2026-12-12T07:22:10.309200Z",
           "status": "degraded",
@@ -2266,14 +2274,6 @@
           "response_time_ms": 1808,
           "error_message": null,
           "ssl_valid": true
-        },
-        {
-          "timestamp": "2026-05-22T17:06:09.939871Z",
-          "status": "degraded",
-          "http_status": 200,
-          "response_time_ms": 2034,
-          "error_message": null,
-          "ssl_valid": true
         }
       ]
     },
@@ -2282,12 +2282,20 @@
       "platform": "YouTube",
       "url": "https://www.youtube.com/howyoutubeworks/our-policies/",
       "current_status": "healthy",
-      "last_success": "2026-12-12T07:22:10.485043Z",
+      "last_success": "2026-12-18T19:28:11.296402Z",
       "last_failure": null,
       "consecutive_failures": 0,
-      "total_checks": 854,
-      "success_count": 854,
+      "total_checks": 855,
+      "success_count": 855,
       "health_history": [
+        {
+          "timestamp": "2026-12-18T19:28:11.296402Z",
+          "status": "healthy",
+          "http_status": 200,
+          "response_time_ms": 235,
+          "error_message": null,
+          "ssl_valid": true
+        },
         {
           "timestamp": "2026-12-12T07:22:10.485043Z",
           "status": "healthy",
@@ -2519,14 +2527,6 @@
           "response_time_ms": 170,
           "error_message": null,
           "ssl_valid": true
-        },
-        {
-          "timestamp": "2026-05-22T17:06:10.381359Z",
-          "status": "healthy",
-          "http_status": 200,
-          "response_time_ms": 299,
-          "error_message": null,
-          "ssl_valid": true
         }
       ]
     },
@@ -2535,12 +2535,20 @@
       "platform": "YouTube",
       "url": "https://support.google.com/youtube/answer/2802268",
       "current_status": "healthy",
-      "last_success": "2026-12-12T07:22:11.036897Z",
+      "last_success": "2026-12-18T19:28:12.414068Z",
       "last_failure": "2026-09-11T18:08:42.850136Z",
       "consecutive_failures": 0,
-      "total_checks": 854,
-      "success_count": 637,
+      "total_checks": 855,
+      "success_count": 638,
       "health_history": [
+        {
+          "timestamp": "2026-12-18T19:28:12.414068Z",
+          "status": "healthy",
+          "http_status": 200,
+          "response_time_ms": 743,
+          "error_message": null,
+          "ssl_valid": true
+        },
         {
           "timestamp": "2026-12-12T07:22:11.036897Z",
           "status": "healthy",
@@ -2772,14 +2780,6 @@
           "response_time_ms": 339,
           "error_message": null,
           "ssl_valid": true
-        },
-        {
-          "timestamp": "2026-05-22T17:06:10.873463Z",
-          "status": "healthy",
-          "http_status": 200,
-          "response_time_ms": 344,
-          "error_message": null,
-          "ssl_valid": true
         }
       ]
     },
@@ -2787,13 +2787,21 @@
       "slug": "meta-commerce-policies",
       "platform": "Meta",
       "url": "https://www.facebook.com/policies_center/commerce",
-      "current_status": "healthy",
-      "last_success": "2026-12-12T07:22:12.295597Z",
+      "current_status": "degraded",
+      "last_success": "2026-12-18T19:28:12.842210Z",
       "last_failure": null,
       "consecutive_failures": 0,
-      "total_checks": 854,
-      "success_count": 854,
+      "total_checks": 855,
+      "success_count": 855,
       "health_history": [
+        {
+          "timestamp": "2026-12-18T19:28:12.842210Z",
+          "status": "degraded",
+          "http_status": 200,
+          "response_time_ms": 2693,
+          "error_message": null,
+          "ssl_valid": true
+        },
         {
           "timestamp": "2026-12-12T07:22:12.295597Z",
           "status": "healthy",
@@ -3025,14 +3033,6 @@
           "response_time_ms": 1884,
           "error_message": null,
           "ssl_valid": true
-        },
-        {
-          "timestamp": "2026-05-22T17:06:10.011714Z",
-          "status": "healthy",
-          "http_status": 200,
-          "response_time_ms": 1651,
-          "error_message": null,
-          "ssl_valid": true
         }
       ]
     },
@@ -3040,13 +3040,21 @@
       "slug": "meta-blocking-people",
       "platform": "Meta",
       "url": "https://help.instagram.com/426700567389543",
-      "current_status": "healthy",
-      "last_success": "2026-12-12T07:22:11.865665Z",
+      "current_status": "degraded",
+      "last_success": "2026-12-18T19:28:13.135266Z",
       "last_failure": "2026-02-01T06:59:09.572643Z",
       "consecutive_failures": 0,
-      "total_checks": 854,
-      "success_count": 841,
+      "total_checks": 855,
+      "success_count": 842,
       "health_history": [
+        {
+          "timestamp": "2026-12-18T19:28:13.135266Z",
+          "status": "degraded",
+          "http_status": 200,
+          "response_time_ms": 2746,
+          "error_message": null,
+          "ssl_valid": true
+        },
         {
           "timestamp": "2026-12-12T07:22:11.865665Z",
           "status": "healthy",
@@ -3278,14 +3286,6 @@
           "response_time_ms": 1868,
           "error_message": null,
           "ssl_valid": true
-        },
-        {
-          "timestamp": "2026-05-22T17:06:12.081853Z",
-          "status": "degraded",
-          "http_status": 200,
-          "response_time_ms": 2023,
-          "error_message": null,
-          "ssl_valid": true
         }
       ]
     },
@@ -3294,12 +3294,20 @@
       "platform": "YouTube",
       "url": "https://support.google.com/merchants/answer/6149970",
       "current_status": "healthy",
-      "last_success": "2026-12-12T07:22:11.291413Z",
+      "last_success": "2026-12-18T19:28:12.400277Z",
       "last_failure": "2026-04-03T15:37:10.022506Z",
       "consecutive_failures": 0,
-      "total_checks": 854,
-      "success_count": 639,
+      "total_checks": 855,
+      "success_count": 640,
       "health_history": [
+        {
+          "timestamp": "2026-12-18T19:28:12.400277Z",
+          "status": "healthy",
+          "http_status": 200,
+          "response_time_ms": 598,
+          "error_message": null,
+          "ssl_valid": true
+        },
         {
           "timestamp": "2026-12-12T07:22:11.291413Z",
           "status": "healthy",
@@ -3531,14 +3539,6 @@
           "response_time_ms": 347,
           "error_message": null,
           "ssl_valid": true
-        },
-        {
-          "timestamp": "2026-05-22T17:06:10.900717Z",
-          "status": "healthy",
-          "http_status": 200,
-          "response_time_ms": 374,
-          "error_message": null,
-          "ssl_valid": true
         }
       ]
     },
@@ -3547,12 +3547,20 @@
       "platform": "YouTube",
       "url": "https://support.google.com/youtube/answer/9482361",
       "current_status": "degraded",
-      "last_success": "2026-12-12T07:22:13.771096Z",
+      "last_success": "2026-12-18T19:28:14.966997Z",
       "last_failure": "2026-04-03T15:37:15.742964Z",
       "consecutive_failures": 0,
-      "total_checks": 854,
-      "success_count": 849,
+      "total_checks": 855,
+      "success_count": 850,
       "health_history": [
+        {
+          "timestamp": "2026-12-18T19:28:14.966997Z",
+          "status": "degraded",
+          "http_status": 200,
+          "response_time_ms": 2414,
+          "error_message": null,
+          "ssl_valid": true
+        },
         {
           "timestamp": "2026-12-12T07:22:13.771096Z",
           "status": "degraded",
@@ -3782,14 +3790,6 @@
           "status": "healthy",
           "http_status": 200,
           "response_time_ms": 1661,
-          "error_message": null,
-          "ssl_valid": true
-        },
-        {
-          "timestamp": "2026-05-22T17:06:12.547082Z",
-          "status": "healthy",
-          "http_status": 200,
-          "response_time_ms": 1924,
           "error_message": null,
           "ssl_valid": true
         }
@@ -4307,11 +4307,19 @@
       "url": "https://help.whatnot.com/hc/en-us/articles/5380505120269-What-Actions-We-Take",
       "current_status": "failed",
       "last_success": "2026-11-20T22:06:07.601436Z",
-      "last_failure": "2026-12-12T07:22:13.148597Z",
-      "consecutive_failures": 3,
-      "total_checks": 854,
+      "last_failure": "2026-12-18T19:28:14.652377Z",
+      "consecutive_failures": 4,
+      "total_checks": 855,
       "success_count": 843,
       "health_history": [
+        {
+          "timestamp": "2026-12-18T19:28:14.652377Z",
+          "status": "failed",
+          "http_status": 403,
+          "response_time_ms": 1407,
+          "error_message": "HTTP 403",
+          "ssl_valid": null
+        },
         {
           "timestamp": "2026-12-12T07:22:13.148597Z",
           "status": "failed",
@@ -4543,14 +4551,6 @@
           "response_time_ms": 1484,
           "error_message": null,
           "ssl_valid": true
-        },
-        {
-          "timestamp": "2026-05-22T17:06:12.964281Z",
-          "status": "healthy",
-          "http_status": 200,
-          "response_time_ms": 1882,
-          "error_message": null,
-          "ssl_valid": true
         }
       ]
     },
@@ -4560,11 +4560,19 @@
       "url": "https://help.whatnot.com/hc/en-us/articles/360061194552-Whatnot-Buyer-Protection-Policy",
       "current_status": "failed",
       "last_success": "2026-11-20T22:06:08.699231Z",
-      "last_failure": "2026-12-12T07:22:13.693894Z",
-      "consecutive_failures": 3,
-      "total_checks": 854,
+      "last_failure": "2026-12-18T19:28:14.539814Z",
+      "consecutive_failures": 4,
+      "total_checks": 855,
       "success_count": 834,
       "health_history": [
+        {
+          "timestamp": "2026-12-18T19:28:14.539814Z",
+          "status": "failed",
+          "http_status": 403,
+          "response_time_ms": 1274,
+          "error_message": "HTTP 403",
+          "ssl_valid": null
+        },
         {
           "timestamp": "2026-12-12T07:22:13.693894Z",
           "status": "failed",
@@ -4796,14 +4804,6 @@
           "response_time_ms": 1616,
           "error_message": null,
           "ssl_valid": true
-        },
-        {
-          "timestamp": "2026-05-22T17:06:14.230611Z",
-          "status": "healthy",
-          "http_status": 200,
-          "response_time_ms": 1876,
-          "error_message": null,
-          "ssl_valid": true
         }
       ]
     },
@@ -4813,11 +4813,19 @@
       "url": "https://help.whatnot.com/hc/en-us/articles/6212550318477-Moderator-Guidelines",
       "current_status": "failed",
       "last_success": "2026-11-20T22:06:09.187596Z",
-      "last_failure": "2026-12-12T07:22:14.309177Z",
-      "consecutive_failures": 3,
-      "total_checks": 854,
+      "last_failure": "2026-12-18T19:28:15.730801Z",
+      "consecutive_failures": 4,
+      "total_checks": 855,
       "success_count": 838,
       "health_history": [
+        {
+          "timestamp": "2026-12-18T19:28:15.730801Z",
+          "status": "failed",
+          "http_status": 403,
+          "response_time_ms": 1373,
+          "error_message": "HTTP 403",
+          "ssl_valid": null
+        },
         {
           "timestamp": "2026-12-12T07:22:14.309177Z",
           "status": "failed",
@@ -5049,14 +5057,6 @@
           "response_time_ms": 1707,
           "error_message": null,
           "ssl_valid": true
-        },
-        {
-          "timestamp": "2026-05-22T17:06:14.277007Z",
-          "status": "healthy",
-          "http_status": 200,
-          "response_time_ms": 1689,
-          "error_message": null,
-          "ssl_valid": true
         }
       ]
     },
@@ -5065,12 +5065,20 @@
       "platform": "Twitch",
       "url": "https://www.twitch.tv/p/legal/community-guidelines/",
       "current_status": "degraded",
-      "last_success": "2026-12-12T07:22:16.101670Z",
+      "last_success": "2026-12-18T19:28:18.245631Z",
       "last_failure": "2025-09-24T18:31:59.484605Z",
       "consecutive_failures": 0,
-      "total_checks": 840,
-      "success_count": 837,
+      "total_checks": 841,
+      "success_count": 838,
       "health_history": [
+        {
+          "timestamp": "2026-12-18T19:28:18.245631Z",
+          "status": "degraded",
+          "http_status": 200,
+          "response_time_ms": 3772,
+          "error_message": null,
+          "ssl_valid": true
+        },
         {
           "timestamp": "2026-12-12T07:22:16.101670Z",
           "status": "degraded",
@@ -5300,14 +5308,6 @@
           "status": "healthy",
           "http_status": 200,
           "response_time_ms": 1522,
-          "error_message": null,
-          "ssl_valid": true
-        },
-        {
-          "timestamp": "2026-05-22T17:06:14.281622Z",
-          "status": "healthy",
-          "http_status": 200,
-          "response_time_ms": 1618,
           "error_message": null,
           "ssl_valid": true
         }
@@ -6583,12 +6583,20 @@
       "platform": "TikTok",
       "url": "https://www.tiktok.com/safety/en/policies-and-engagement",
       "current_status": "degraded",
-      "last_success": "2026-12-12T07:22:09.988098Z",
+      "last_success": "2026-12-18T19:28:09.176246Z",
       "last_failure": null,
       "consecutive_failures": 0,
-      "total_checks": 28,
-      "success_count": 28,
+      "total_checks": 29,
+      "success_count": 29,
       "health_history": [
+        {
+          "timestamp": "2026-12-18T19:28:09.176246Z",
+          "status": "degraded",
+          "http_status": 200,
+          "response_time_ms": 2192,
+          "error_message": null,
+          "ssl_valid": true
+        },
         {
           "timestamp": "2026-12-12T07:22:09.988098Z",
           "status": "degraded",
@@ -6821,11 +6829,19 @@
       "url": "https://help.whatnot.com/hc/en-us/articles/9816865522317-Block-someone-on-Whatnot",
       "current_status": "failed",
       "last_success": "2026-12-04T22:17:53.981517Z",
-      "last_failure": "2026-12-12T07:22:12.706465Z",
-      "consecutive_failures": 1,
-      "total_checks": 28,
+      "last_failure": "2026-12-18T19:28:14.251393Z",
+      "consecutive_failures": 2,
+      "total_checks": 29,
       "success_count": 23,
       "health_history": [
+        {
+          "timestamp": "2026-12-18T19:28:14.251393Z",
+          "status": "failed",
+          "http_status": 403,
+          "response_time_ms": 1302,
+          "error_message": "HTTP 403",
+          "ssl_valid": null
+        },
         {
           "timestamp": "2026-12-12T07:22:12.706465Z",
           "status": "failed",
@@ -7056,13 +7072,21 @@
       "slug": "whatnot-how-to-report",
       "platform": "Whatnot",
       "url": "https://help.whatnot.com/hc/en-us/articles/5380381014925-Report-a-profile-or-listing-on-Whatnot",
-      "current_status": "failed",
-      "last_success": "2026-12-04T22:17:53.572459Z",
+      "current_status": "healthy",
+      "last_success": "2026-12-18T19:28:14.419168Z",
       "last_failure": "2026-12-12T07:22:12.785001Z",
-      "consecutive_failures": 1,
-      "total_checks": 28,
-      "success_count": 26,
+      "consecutive_failures": 0,
+      "total_checks": 29,
+      "success_count": 27,
       "health_history": [
+        {
+          "timestamp": "2026-12-18T19:28:14.419168Z",
+          "status": "healthy",
+          "http_status": 200,
+          "response_time_ms": 1842,
+          "error_message": null,
+          "ssl_valid": true
+        },
         {
           "timestamp": "2026-12-12T07:22:12.785001Z",
           "status": "failed",
@@ -7294,12 +7318,20 @@
       "platform": "Twitch",
       "url": "https://legal.twitch.com/legal/terms-of-service/",
       "current_status": "healthy",
-      "last_success": "2026-12-12T07:22:15.112488Z",
+      "last_success": "2026-12-18T19:28:16.530996Z",
       "last_failure": null,
       "consecutive_failures": 0,
-      "total_checks": 28,
-      "success_count": 28,
+      "total_checks": 29,
+      "success_count": 29,
       "health_history": [
+        {
+          "timestamp": "2026-12-18T19:28:16.530996Z",
+          "status": "healthy",
+          "http_status": 200,
+          "response_time_ms": 1848,
+          "error_message": null,
+          "ssl_valid": true
+        },
         {
           "timestamp": "2026-12-12T07:22:15.112488Z",
           "status": "healthy",
@@ -7531,12 +7563,20 @@
       "platform": "Twitch",
       "url": "https://legal.twitch.com/legal/monetized-streamer-agreement/",
       "current_status": "healthy",
-      "last_success": "2026-12-12T07:22:15.504932Z",
+      "last_success": "2026-12-18T19:28:17.049429Z",
       "last_failure": null,
       "consecutive_failures": 0,
-      "total_checks": 28,
-      "success_count": 28,
+      "total_checks": 29,
+      "success_count": 29,
       "health_history": [
+        {
+          "timestamp": "2026-12-18T19:28:17.049429Z",
+          "status": "healthy",
+          "http_status": 200,
+          "response_time_ms": 1960,
+          "error_message": null,
+          "ssl_valid": true
+        },
         {
           "timestamp": "2026-12-12T07:22:15.504932Z",
           "status": "healthy",
@@ -7768,12 +7808,20 @@
       "platform": "Twitch",
       "url": "https://legal.twitch.com/legal/terms-of-sale/",
       "current_status": "healthy",
-      "last_success": "2026-12-12T07:22:15.398805Z",
+      "last_success": "2026-12-18T19:28:16.618227Z",
       "last_failure": null,
       "consecutive_failures": 0,
-      "total_checks": 28,
-      "success_count": 28,
+      "total_checks": 29,
+      "success_count": 29,
       "health_history": [
+        {
+          "timestamp": "2026-12-18T19:28:16.618227Z",
+          "status": "healthy",
+          "http_status": 200,
+          "response_time_ms": 1885,
+          "error_message": null,
+          "ssl_valid": true
+        },
         {
           "timestamp": "2026-12-12T07:22:15.398805Z",
           "status": "healthy",
@@ -8005,12 +8053,20 @@
       "platform": "Twitch",
       "url": "https://legal.twitch.com/legal/privacy-policy/",
       "current_status": "healthy",
-      "last_success": "2026-12-12T07:22:16.106509Z",
+      "last_success": "2026-12-18T19:28:17.257602Z",
       "last_failure": null,
       "consecutive_failures": 0,
-      "total_checks": 28,
-      "success_count": 28,
+      "total_checks": 29,
+      "success_count": 29,
       "health_history": [
+        {
+          "timestamp": "2026-12-18T19:28:17.257602Z",
+          "status": "healthy",
+          "http_status": 200,
+          "response_time_ms": 1449,
+          "error_message": null,
+          "ssl_valid": true
+        },
         {
           "timestamp": "2026-12-12T07:22:16.106509Z",
           "status": "healthy",
@@ -8242,12 +8298,20 @@
       "platform": "Twitch",
       "url": "https://legal.twitch.com/legal/dmca-guidelines/",
       "current_status": "healthy",
-      "last_success": "2026-12-12T07:22:16.439186Z",
+      "last_success": "2026-12-18T19:28:17.830846Z",
       "last_failure": null,
       "consecutive_failures": 0,
-      "total_checks": 28,
-      "success_count": 28,
+      "total_checks": 29,
+      "success_count": 29,
       "health_history": [
+        {
+          "timestamp": "2026-12-18T19:28:17.830846Z",
+          "status": "healthy",
+          "http_status": 200,
+          "response_time_ms": 1246,
+          "error_message": null,
+          "ssl_valid": true
+        },
         {
           "timestamp": "2026-12-12T07:22:16.439186Z",
           "status": "healthy",
@@ -8477,11 +8541,11 @@
   },
   "system_health": {
     "total_urls": 34,
-    "healthy_urls": 18,
-    "degraded_urls": 8,
-    "failed_urls": 8,
+    "healthy_urls": 16,
+    "degraded_urls": 11,
+    "failed_urls": 7,
     "unknown_urls": 0,
-    "system_uptime": 76.47,
-    "last_check": "2026-12-12T07:22:16.448987Z"
+    "system_uptime": 79.41,
+    "last_check": "2026-12-18T19:28:18.255143Z"
   }
 }
