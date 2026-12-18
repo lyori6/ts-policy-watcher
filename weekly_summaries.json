@@ -9126,5 +9126,42 @@
         "commit_hash": "a759eae00320e55d1600d11a27be7ccebc620b07"
       }
     ]
+  },
+  "2026-12-12_to_2026-12-18": {
+    "run_metadata": {
+      "run_date": "2026-12-18T22:39:10.521863+00:00",
+      "run_type": "scheduled",
+      "week_start": "2026-12-12",
+      "week_end": "2026-12-18",
+      "generated_by": "friday_automation"
+    },
+    "summary": "### Executive Summary\n- **Simplification and Clarity**: Multiple platforms updated their policies to simplify language and improve user understanding, reducing redundancy and focusing on relevant information.\n- **Expanded Accessibility**: Whatnot added support for additional languages, broadening the accessibility of their policies.\n- **Risk Mitigation**: Whatnot introduced significant changes to their Buyer Protection policy, including new exclusions and clearer guidelines for claims, to mitigate financial risks.\n\n### Platform Highlights\n**Meta**\n- **Meta Appeal Process**:\n  - Removed outdated and less relevant articles.\n  - Reordered related articles to prioritize the Oversight Board and relevant appeal processes.\n  - Removed duplicate content to improve readability.\n- **Meta Community Guidelines**:\n  - Added explicit mention of Threads.\n  - Removed reference to outdated \"US English version.\"\n  - Corrected grammatical errors and added links to ensure completeness.\n\n**Whatnot**\n- **Whatnot Buyer Protection Policy Update**:\n  - Expanded language support to Espa\u00f1ol (Espa\u00f1a) and Italiano (Italia).\n  - Streamlined policy structure for better readability.\n  - Added new sections for additional protections and refined claim filing processes.\n  - Introduced new exclusion for high-value shipments without signature confirmation.\n  - Enhanced clarity on reimbursements and not covered scenarios.\n- **Whatnot Community Guidelines**:\n  - Removed formatting directive for consistent display.\n  - Updated file content (specific changes not detailed).\n\n### Risk Assessment\n- **Whatnot Buyer Protection Policy**:\n  - **Immediate Attention Required**: The new exclusion for high-value shipments without signature confirmation is a significant risk mitigation measure. Ensure that users are clearly informed about this change to avoid disputes and potential financial losses.\n  - **Monitoring Needed**: The strengthened language around \"Unreceived orders marked delivered\" claims requires close monitoring to prevent abuse and ensure fair resolution.\n\n### Trends Analysis\n- **User Experience Focus**: Both Meta and Whatnot made changes aimed at simplifying user interactions and improving clarity, indicating a trend towards enhancing user experience.\n- **Policy Clarity and Accessibility**: Whatnot's addition of new languages and Meta's removal of outdated references show a trend towards making policies more accessible and understandable to a broader audience.\n- **Risk Management**: Whatnot's updates to the Buyer Protection policy highlight a trend towards proactive risk management, ensuring that policies are clear and enforceable while protecting the platform from potential financial exposure.",
+    "changes_count": 1,
+    "changed_policies": [
+      {
+        "policy_key": "meta-appeal-process",
+        "file_path": "snapshots/production/meta-appeal-process/snapshot.html",
+        "commit_date": "2026-12-18 19:33:34 +0000",
+        "commit_hash": "67f532ada89579ba0d3680ffc6f1db58c6003762"
+      },
+      {
+        "policy_key": "meta-community-guidelines",
+        "file_path": "snapshots/production/meta-community-guidelines/snapshot.html",
+        "commit_date": "2026-12-18 19:33:34 +0000",
+        "commit_hash": "67f532ada89579ba0d3680ffc6f1db58c6003762"
+      },
+      {
+        "policy_key": "whatnot-buyer-protection",
+        "file_path": "snapshots/production/whatnot-buyer-protection/snapshot.html",
+        "commit_date": "2026-12-18 19:33:34 +0000",
+        "commit_hash": "67f532ada89579ba0d3680ffc6f1db58c6003762"
+      },
+      {
+        "policy_key": "whatnot-community-guidelines",
+        "file_path": "snapshots/production/whatnot-community-guidelines/snapshot.html",
+        "commit_date": "2026-12-18 19:33:34 +0000",
+        "commit_hash": "67f532ada89579ba0d3680ffc6f1db58c6003762"
+      }
+    ]
   }
 }
