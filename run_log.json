@@ -1,5 +1,16 @@
 [
   {
+    "timestamp_utc": "2026-12-18T19:28:18.526392Z",
+    "status": "partial_failure",
+    "pages_checked": 26,
+    "changes_found": 4,
+    "errors": [
+      "Attempt 3/3 FAILED for whatnot-hate-and-harassment. Error Type: 403_forbidden. Reason: HTTP 403: ",
+      "Attempt 3/3 FAILED for whatnot-how-to-report. Error Type: 403_forbidden. Reason: HTTP 403: ",
+      "Attempt 3/3 FAILED for whatnot-enforcement-actions. Error Type: 403_forbidden. Reason: HTTP 403: "
+    ]
+  },
+  {
     "timestamp_utc": "2026-12-12T07:22:16.714607Z",
     "status": "partial_failure",
     "pages_checked": 26,
@@ -200,13 +211,6 @@
   },
   {
     "timestamp_utc": "2026-07-03T16:23:20.530781Z",
-    "status": "success",
-    "pages_checked": 26,
-    "changes_found": 5,
-    "errors": []
-  },
-  {
-    "timestamp_utc": "2026-06-26T16:58:57.395355Z",
     "status": "success",
     "pages_checked": 26,
     "changes_found": 5,
