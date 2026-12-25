@@ -9163,5 +9163,36 @@
         "commit_hash": "67f532ada89579ba0d3680ffc6f1db58c6003762"
       }
     ]
+  },
+  "2026-12-19_to_2026-12-25": {
+    "run_metadata": {
+      "run_date": "2026-12-25T23:20:00.480771+00:00",
+      "run_type": "scheduled",
+      "week_start": "2026-12-19",
+      "week_end": "2026-12-25",
+      "generated_by": "friday_automation"
+    },
+    "summary": "## Executive Summary\n\n- **Meta Appeal Process**: Streamlined the appeal process by removing redundant content and updating related articles for better user guidance.\n- **Whatnot Enforcement Actions**: Introduced a new enforcement action type, \"Ongoing Investigation Suspension,\" and centralized the appeal process to the Account Health Dashboard.\n- **Whatnot How To Report**: Improved policy discoverability and user experience with refocused related articles and UX enhancements.\n\n## Platform Highlights\n\n### Meta\n\n- **Meta Appeal Process**:\n  - Removed redundant sections and duplicate links.\n  - Updated related articles for clarity and consistency.\n  - Made minor text adjustments for better readability.\n\n### Whatnot\n\n- **Whatnot Enforcement Actions**:\n  - **New Enforcement Action**: Added \"Ongoing Investigation Suspension\" to temporarily suspend accounts during serious issue reviews.\n  - **Appeal Process Centralized**: Directed users to submit appeals via the Account Health Dashboard.\n  - **Minor Updates**: Updated image assets, corrected typos, and made formatting adjustments.\n\n- **Whatnot How To Report**:\n  - **Policy & Discoverability Enhancements**: Refocused related articles and renamed sections for better navigation.\n  - **User Experience (UX) Improvements**: Added feedback UI and refreshed main image asset.\n  - **Localization Clarity**: Specified the English language option as \"English (United States).\"\n\n## Risk Assessment\n\n- **Whatnot Enforcement Actions**: The introduction of the \"Ongoing Investigation Suspension\" requires monitoring to ensure it effectively communicates with users and manages expectations during investigations.\n- **Whatnot How To Report**: Ensure that deprioritized policies remain easily discoverable to avoid user frustration when reporting specific issues.\n\n## Trends Analysis\n\n- **Policy Clarity and Consistency**: Both Meta and Whatnot focused on improving the clarity and consistency of their policies, particularly in the appeal and reporting processes.\n- **User Experience Enhancements**: Both platforms made UX improvements to streamline user interactions and provide better feedback mechanisms.\n- **Regulatory Compliance**: Whatnot's inclusion of links to the **EU General Product Safety Regulation** and **EU Digital Services Act** indicates a trend towards ensuring compliance with regional regulations.",
+    "changes_count": 1,
+    "changed_policies": [
+      {
+        "policy_key": "meta-appeal-process",
+        "file_path": "snapshots/production/meta-appeal-process/snapshot.html",
+        "commit_date": "2026-12-25 20:27:02 +0000",
+        "commit_hash": "b8fd5c4901f6301cac6b3d91512eb77cd6f9bde1"
+      },
+      {
+        "policy_key": "whatnot-enforcement-actions",
+        "file_path": "snapshots/production/whatnot-enforcement-actions/snapshot.html",
+        "commit_date": "2026-12-25 20:27:02 +0000",
+        "commit_hash": "b8fd5c4901f6301cac6b3d91512eb77cd6f9bde1"
+      },
+      {
+        "policy_key": "whatnot-how-to-report",
+        "file_path": "snapshots/production/whatnot-how-to-report/snapshot.html",
+        "commit_date": "2026-12-25 20:27:02 +0000",
+        "commit_hash": "b8fd5c4901f6301cac6b3d91512eb77cd6f9bde1"
+      }
+    ]
   }
 }
