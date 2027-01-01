@@ -1,5 +1,15 @@
 [
   {
+    "timestamp_utc": "2027-01-01T21:33:32.942433Z",
+    "status": "partial_failure",
+    "pages_checked": 26,
+    "changes_found": 6,
+    "errors": [
+      "Attempt 3/3 FAILED for whatnot-enforcement-actions. Error Type: 403_forbidden. Reason: HTTP 403: ",
+      "Attempt 3/3 FAILED for whatnot-buyer-protection. Error Type: 403_forbidden. Reason: HTTP 403: "
+    ]
+  },
+  {
     "timestamp_utc": "2026-12-25T20:23:09.330516Z",
     "status": "partial_failure",
     "pages_checked": 26,
@@ -208,14 +218,5 @@
     "pages_checked": 26,
     "changes_found": 4,
     "errors": []
-  },
-  {
-    "timestamp_utc": "2026-07-10T16:53:42.924830Z",
-    "status": "partial_failure",
-    "pages_checked": 26,
-    "changes_found": 4,
-    "errors": [
-      "Attempt 1/2 FAILED for whatnot-community-guidelines. Error Type: 403_forbidden. Reason: HTTP 403: "
-    ]
   }
 ]
