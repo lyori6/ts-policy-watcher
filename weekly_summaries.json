@@ -9194,5 +9194,54 @@
         "commit_hash": "b8fd5c4901f6301cac6b3d91512eb77cd6f9bde1"
       }
     ]
+  },
+  "2026-12-27_to_2027-01-02": {
+    "run_metadata": {
+      "run_date": "2027-01-02T00:29:50.063257+00:00",
+      "run_type": "scheduled",
+      "week_start": "2026-12-27",
+      "week_end": "2027-01-02",
+      "generated_by": "friday_automation"
+    },
+    "summary": "### Executive Summary\n- **Simplification and Clarification**: Multiple platforms updated their policies to simplify user interfaces and clarify guidelines, particularly in areas related to user safety and content moderation.\n- **Enhanced User Feedback Mechanisms**: YouTube introduced new feedback sections to improve user support and gather more detailed feedback on policy content.\n- **Content Moderation Updates**: Twitch expanded its community guidelines to include more specific examples of prohibited content, particularly around self-destructive behavior and youth safety.\n\n### Platform Highlights\n- **Meta**\n  - **Appeal Process**: Simplified the user interface by removing redundant options and related articles, making it easier for users to find relevant information.\n  - **Blocking People**: Updated terminology and copyright year with no functional changes.\n\n- **Twitch**\n  - **Self-Destructive Behavior**: Added detailed examples of prohibited content, including promotion of eating disorders, substance misuse, and dangerous activities.\n  - **Youth Safety**: Clarified the definition of youth and added examples of prohibited content, including interactions with minors and depiction of nudity.\n\n- **YouTube**\n  - **Harassment Policy**: Introduced a feedback survey and additional support options to enhance user experience.\n  - **Hiding Users**: Updated country-specific URLs and made extensive changes to JavaScript code for improved functionality.\n  - **Shopping Ads Policy**: Added new sections for user feedback and help center links, along with updates to JavaScript functions and array prototypes.\n\n### Risk Assessment\n- **Immediate Attention Required**:\n  - **Twitch Community Guidelines**: The addition of detailed examples of prohibited content in the \"Self-Destructive Behavior\" and \"Youth Safety\" sections may require immediate attention to ensure consistent enforcement and user education.\n  - **YouTube JavaScript Changes**: Extensive updates to JavaScript code in the \"Hiding Users\" and \"Shopping Ads Policy\" sections may need thorough testing to ensure no disruptions in user experience.\n\n### Trends Analysis\n- **User Interface Simplification**: Both Meta and Twitch focused on simplifying their user interfaces and clarifying guidelines, indicating a trend towards making policy information more accessible.\n- **Enhanced Content Moderation**: Twitch's updates to community guidelines reflect a growing emphasis on detailed content moderation, particularly in sensitive areas like self-destructive behavior and youth safety.\n- **User Feedback Mechanisms**: YouTube's introduction of feedback sections across multiple policies suggests a trend towards more interactive and user-centric policy communication.",
+    "changes_count": 1,
+    "changed_policies": [
+      {
+        "policy_key": "meta-appeal-process",
+        "file_path": "snapshots/production/meta-appeal-process/snapshot.html",
+        "commit_date": "2027-01-01 21:37:05 +0000",
+        "commit_hash": "6c7ed00c54563ca3a7de120da16ae5a806df0353"
+      },
+      {
+        "policy_key": "meta-blocking-people",
+        "file_path": "snapshots/production/meta-blocking-people/snapshot.html",
+        "commit_date": "2027-01-01 21:37:05 +0000",
+        "commit_hash": "6c7ed00c54563ca3a7de120da16ae5a806df0353"
+      },
+      {
+        "policy_key": "twitch-community-guidelines",
+        "file_path": "snapshots/production/twitch-community-guidelines/snapshot.html",
+        "commit_date": "2027-01-01 21:37:05 +0000",
+        "commit_hash": "6c7ed00c54563ca3a7de120da16ae5a806df0353"
+      },
+      {
+        "policy_key": "youtube-harassment-policy",
+        "file_path": "snapshots/production/youtube-harassment-policy/snapshot.html",
+        "commit_date": "2027-01-01 21:37:05 +0000",
+        "commit_hash": "6c7ed00c54563ca3a7de120da16ae5a806df0353"
+      },
+      {
+        "policy_key": "youtube-hiding-users",
+        "file_path": "snapshots/production/youtube-hiding-users/snapshot.html",
+        "commit_date": "2027-01-01 21:37:05 +0000",
+        "commit_hash": "6c7ed00c54563ca3a7de120da16ae5a806df0353"
+      },
+      {
+        "policy_key": "youtube-shopping-ads-policy",
+        "file_path": "snapshots/production/youtube-shopping-ads-policy/snapshot.html",
+        "commit_date": "2027-01-01 21:37:05 +0000",
+        "commit_hash": "6c7ed00c54563ca3a7de120da16ae5a806df0353"
+      }
+    ]
   }
 }
